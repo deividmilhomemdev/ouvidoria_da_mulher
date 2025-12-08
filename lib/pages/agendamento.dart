@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-// Certifique-se que o caminho do import está correto para o seu projeto
 import 'package:aplicacao/services/database.dart';
 
 class AgendarSessao extends StatefulWidget {
@@ -200,4 +199,5 @@ class _AgendarSessaoState extends State<AgendarSessao> {
       ),
     );
   }
+
 }
