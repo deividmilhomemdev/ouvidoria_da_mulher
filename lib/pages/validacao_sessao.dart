@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-// Ajuste o caminho do import conforme sua estrutura
 import '../services/database.dart';
 
 class ValidarSessao extends StatefulWidget {
@@ -190,4 +189,5 @@ class _ValidarSessaoState extends State<ValidarSessao> {
       ),
     );
   }
+
 }
