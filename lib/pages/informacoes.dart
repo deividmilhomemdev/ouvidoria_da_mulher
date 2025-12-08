@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
-// Certifique-se que o caminho para o seu database está correto
 import '../services/database.dart';
 
 class MaisInfo extends StatefulWidget {
@@ -264,4 +263,5 @@ class DetalheImagemPage extends StatelessWidget {
       ),
     );
   }
+
 }
