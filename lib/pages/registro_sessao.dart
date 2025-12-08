@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-// Ajuste o caminho do import conforme sua estrutura de pastas
 import 'package:aplicacao/services/database.dart';
 
 class SessoesRegistradas extends StatefulWidget {
@@ -277,4 +276,5 @@ class _SessoesRegistradasState extends State<SessoesRegistradas> {
       ),
     );
   }
+
 }
