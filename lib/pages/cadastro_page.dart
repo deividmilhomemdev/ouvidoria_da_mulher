@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-// IMPORTANTE: Ajuste o caminho abaixo para onde seu arquivo database.dart está salvo
 import 'package:aplicacao/services/database.dart';
 
 class CadastroPage extends StatefulWidget {
@@ -184,4 +183,5 @@ class _CadastroPageState extends State<CadastroPage> {
       ),
     );
   }
+
 }
